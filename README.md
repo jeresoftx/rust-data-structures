@@ -115,6 +115,9 @@ cargo bench
 
 - `AGENTS.md` es la guia de arranque para humanos e IA en este repositorio.
 - `ROADMAP.md` registra el avance del curso sin convertirlo en una fecha limite.
+- El [Project operativo de revisión e integración](https://github.com/users/jeresoftx/projects/27)
+  organiza la auditoría, la revisión humana y la futura incorporación gradual al
+  sitio; su vista principal está agrupada por milestone.
 - `docs/superpowers/plans/2026-07-14-rust-data-structures-course.md` contiene
   el checklist de implementacion inicial.
 - `docs/course-manifest.json` contiene el inventario estable para una futura

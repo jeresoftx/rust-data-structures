@@ -8,9 +8,16 @@ orienta el avance, pero no convierte el curso en una carrera por terminar.
 
 ## Estado Actual
 
-El repositorio acaba de nacer. La primera meta es crear la fundacion del curso:
-identidad, crate Rust, estructura de documentacion, CI y el primer capitulo
-publicable.
+Los doce capítulos previstos tienen implementación, pruebas y benchmarks. Eso
+no equivale a contenido revisado ni publicado: la siguiente etapa es auditar el
+inventario técnico, realizar la revisión editorial humana y decidir en
+`academy-web` el mecanismo de ingestión.
+
+El trabajo está trazado en el
+[Project de revisión e integración](https://github.com/users/jeresoftx/projects/27).
+La ruta crítica es: auditoría técnica, revisión humana, decisión de
+arquitectura para la ingestión, capítulo piloto e integración gradual. La vista
+principal del Project está agrupada por milestone.
 
 El checklist detallado vive en
 [`docs/superpowers/plans/2026-07-14-rust-data-structures-course.md`](docs/superpowers/plans/2026-07-14-rust-data-structures-course.md).
